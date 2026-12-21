@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "game": "valheim",
   "updated": "2026-12-21",
   "mods": [
@@ -60,13 +60,6 @@
       "enabled": true
     },
     {
-      "id": "shudnal-Seasons",
-      "version": "1.11.0",
-      "side": "both",
-      "pinned": false,
-      "enabled": true
-    },
-    {
       "id": "sixefyle-BiggerItemStack",
       "version": "2.0.0",
       "side": "both",
@@ -106,6 +99,11 @@
     "config/*.cfg"
   ],
   "saga": [
+    {
+      "version": 11,
+      "date": "2026-12-21",
+      "notes": "Modpack updated"
+    },
     {
       "version": 10,
       "date": "2026-12-21",
